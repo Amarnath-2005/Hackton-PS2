@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDE specific files
+.idea/
+.vscode/
+
+# Data and models
+data/
+saved_adapters/
+*.bin
+
+# OS specific
+.DS_Store
