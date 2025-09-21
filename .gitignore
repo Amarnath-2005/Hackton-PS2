@@ -14,8 +14,6 @@ venv/
 .vscode/
 
 # Data and models
-data/
-saved_adapters/
 *.bin
 
 # OS specific
